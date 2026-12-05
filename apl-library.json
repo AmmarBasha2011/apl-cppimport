@@ -1,0 +1,20 @@
+{
+  "name": "cppimport",
+  "package": "cppimport",
+  "version": "1.0.0",
+  "title": "مكتبة cppimport — مكتبة cppimport للغة APL للغة APL",
+  "description": "مكتبة cppimport للغة APL. كلمات عربية للغة APL تلف حزمة cppimport.",
+  "entry": "cppimport_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cppimport"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cppimport"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cppimport"
+}
