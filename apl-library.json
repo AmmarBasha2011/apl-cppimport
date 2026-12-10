@@ -3,7 +3,7 @@
  "package": "cppimport",
  "version": "1.0.0",
  "title": "مكتبة cppimport للغة APL",
- "description": "مكتبة cppimport للغة APL. كلمات عربية للغة APL تلف حزمة cppimport.",
+ "description": "استيراد ملفات C++ مباشرة في بايثون بأسماء عربية: البناء من مسار أو للجميع.",
  "entry": "cppimport_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
